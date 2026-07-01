@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: gerador-aviso-samtal
+    env: docker
+    plan: free
+    autoDeploy: true

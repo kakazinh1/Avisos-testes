@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerador de Aviso - SAMTAL</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="topo">
+        <div>
+          <h1>Gerador de Aviso</h1>
+          <p>SAMTAL Controle de Pragas</p>
+        </div>
+        <span class="badge">Modelo exato</span>
+      </div>
+
+      <label for="mensagem">Mensagem do vendedor</label>
+      <textarea id="mensagem" spellcheck="false">Condomínio: Residencial Exemplo
+Data: 05/07/2026
+Hora inicial: 08h
+Hora final: 11h
+Pragas: baratas, formigas e escorpiões
+Áreas: áreas comuns, guarita, casa de lixo e garagem</textarea>
+
+      <div class="botoes">
+        <button id="btnGerar">Gerar PDF</button>
+        <button id="btnLimpar" class="secundario">Limpar</button>
+      </div>
+
+      <div id="status" class="status"></div>
+    </section>
+
+    <section class="ajuda">
+      <h2>Padrão da mensagem</h2>
+      <pre>Condomínio: Residencial Exemplo
+Data: 05/07/2026
+Hora inicial: 08h
+Hora final: 11h
+Pragas: baratas, formigas e escorpiões
+Áreas: áreas comuns, guarita, casa de lixo e garagem</pre>
+      <p>Esta versão usa o modelo visual como base para evitar que a formatação do Word seja alterada no servidor.</p>
+    </section>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
